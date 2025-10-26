@@ -1,2 +1,2 @@
-# milo-crnjanski-sajt
+# miloš-crnjanski-sajt
 prvi sajt sa vežbi
